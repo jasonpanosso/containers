@@ -9,7 +9,7 @@ ARG VERSION_COMMIT
 ADD --checksum=${VERSION_COMMIT} https://github.com/christiaangoossens/hass-oidc-auth.git#${VERSION} /
 
 # upstream's scripts/build: generate static/style.css with Tailwind, then ship custom_components/auth_oidc
-FROM --platform=$BUILDPLATFORM docker.io/library/node:26.13.1-alpine3.24@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS integration
+FROM --platform=$BUILDPLATFORM docker.io/library/node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS integration
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 COPY --from=src / /src
 WORKDIR /src
