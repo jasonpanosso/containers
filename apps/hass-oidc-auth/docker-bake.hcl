@@ -4,12 +4,12 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate-git-tag: depName=christiaangoossens/hass-oidc-auth
-  default = "v1.3.0"
+  default = "v1.4.0"
 }
 
 // commit of the VERSION tag
 variable "VERSION_COMMIT" {
-  default = "5749fcb135415dd8e2bf027f998ad407ece23447"
+  default = "fd43c1e11751d97e05fa6d78dbecef78fd3f4ff2"
 }
 
 group "default" {
