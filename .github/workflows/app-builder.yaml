@@ -88,7 +88,7 @@ jobs:
     needs:
       - prepare
     runs-on: ${{ matrix.runner }}
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
       attestations: write # record this platform's build provenance attestation
       contents: read
