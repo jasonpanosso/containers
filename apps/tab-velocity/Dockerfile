@@ -8,7 +8,7 @@ ARG VERSION_COMMIT
 # fails unless the tag still points at the pinned commit
 ADD --checksum=${VERSION_COMMIT} https://github.com/NEZNAMY/TAB.git#${VERSION} /
 
-FROM --platform=$BUILDPLATFORM docker.io/library/eclipse-temurin:25.0.5.1_2-jdk-noble@sha256:c7eef3dfeb81468533ea48c67bddaa8c7ca916454259e4d0d734d12bcff8e125 AS plugin
+FROM --platform=$BUILDPLATFORM docker.io/library/eclipse-temurin:25.0.5.1_2-jdk-noble@sha256:e1a6ad3d4280bd8c0e501c240b51c85534caf2322a2ae9156fc64ed263f3892f AS plugin
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 COPY --from=src / /src
 WORKDIR /src
