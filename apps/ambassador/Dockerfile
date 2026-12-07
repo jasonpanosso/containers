@@ -9,7 +9,7 @@ ARG VERSION_COMMIT
 # Velocity submodule) because Velocity's build runs `git rev-parse HEAD`
 ADD --keep-git-dir=true --checksum=${VERSION_COMMIT} https://github.com/adde0109/Ambassador.git#${VERSION} /
 
-FROM --platform=$BUILDPLATFORM docker.io/library/eclipse-temurin:17.0.21.1_2-jdk-noble@sha256:8d221db369c64062a041ae21724057fcd59ddfecb74acf0d15302521816412cb AS plugin
+FROM --platform=$BUILDPLATFORM docker.io/library/eclipse-temurin:17.0.21.1_2-jdk-noble@sha256:1f007816337aa8825999d48a14f2891baee0a52fafe572c17d0b88ddb4163158 AS plugin
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 RUN apt-get update -qq \
     && apt-get install -qqy --no-install-recommends git >/dev/null \
