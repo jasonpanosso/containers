@@ -4,12 +4,12 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate-git-tag: depName=NEZNAMY/VelocityScoreboardAPI
-  default = "2.1.1"
+  default = "2.1.2"
 }
 
 // commit of the VERSION tag
 variable "VERSION_COMMIT" {
-  default = "41397cd5a4ceaf0a2a14199acf477153ad127da8"
+  default = "59ea85176e006904b527dcc3d4ea3cd407faa319"
 }
 
 group "default" {
