@@ -3,7 +3,7 @@
 
 # Velocity jar only
 FROM --platform=$BUILDPLATFORM ghcr.io/jqlang/jq:1.8.2@sha256:b9c68867e5766576263a222e91db3de422d802069c7af70440e667a95344e486 AS jq
-FROM --platform=$BUILDPLATFORM docker.io/library/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS velocity
+FROM --platform=$BUILDPLATFORM docker.io/library/alpine:3.25.1@sha256:d9cf96350ec9866cddd85dd2e5aabdde338cd3171de5cac73f2d3f02f3eb21e6 AS velocity
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 COPY --from=jq /jq /usr/local/bin/jq
 ARG VERSION
