@@ -4,12 +4,12 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate-git-tag: depName=NEZNAMY/TAB
-  default = "6.2.1"
+  default = "6.3.0"
 }
 
 // commit of the VERSION tag
 variable "VERSION_COMMIT" {
-  default = "a748a6b2c0770347996b37aaf9f4f50d8cf9ee47"
+  default = "296d728781405933c45d4d73062c88ff57b9d83a"
 }
 
 group "default" {
