@@ -40,7 +40,7 @@ if (missing.length) { console.error("Icons missing from the stand-in:", missing.
 npx ng build --configuration production
 EOF
 
-FROM docker.io/library/rust:1.100.1-alpine3.24@sha256:18f976945a72e7862f00f6aa3b3c96e4abb0db4316dbb098498b0eb1b936c915 AS api
+FROM docker.io/library/rust:1.100.1-alpine3.24@sha256:32e43b6a08f287871bc66c9ef95d5e0f6cb5e0db05a6aad97f35c3fea831a0e7 AS api
 COPY --from=src / /src
 WORKDIR /src
 RUN --mount=type=cache,target=/usr/local/cargo/registry \
