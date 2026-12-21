@@ -9,7 +9,7 @@ ARG VERSION_COMMIT
 # the build derives its version suffix from git tags
 ADD --keep-git-dir=true --checksum=${VERSION_COMMIT} https://github.com/NEZNAMY/VelocityScoreboardAPI.git#${VERSION} /
 
-FROM --platform=$BUILDPLATFORM docker.io/library/eclipse-temurin:25.0.5.1_2-jdk-noble@sha256:e1a6ad3d4280bd8c0e501c240b51c85534caf2322a2ae9156fc64ed263f3892f AS plugin
+FROM --platform=$BUILDPLATFORM docker.io/library/eclipse-temurin:25.0.5.1_2-jdk-noble@sha256:4b8048a40721206a8880e8cd3a6a699fb3d94be4afb5c8ff587bbd8b303149a1 AS plugin
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 ARG VERSION
 COPY --from=src / /src
