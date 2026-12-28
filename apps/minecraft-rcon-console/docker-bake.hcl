@@ -4,12 +4,12 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate-git-tag: depName=Rauks/Minecraft-RCON-Console
-  default = "2.8.8"
+  default = "2.8.9"
 }
 
 // commit of the VERSION tag
 variable "VERSION_COMMIT" {
-  default = "a9b17bdcbcca9264bdcd7a3f1a24f1be1f51db0a"
+  default = "b553cb40377933e6b80cdafc3f893ebaa6a4a4e4"
 }
 
 group "default" {
