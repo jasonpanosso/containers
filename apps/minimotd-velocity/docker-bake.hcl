@@ -4,12 +4,12 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate-git-tag: depName=jpenilla/MiniMOTD
-  default = "v2.2.5"
+  default = "v2.4.0"
 }
 
 // commit of the VERSION tag
 variable "VERSION_COMMIT" {
-  default = "8703ac088f7dff99b2c5c462e4ef33688f9feb46"
+  default = "3fe8416f65ecf18a8cc8d960c5f0272c47ff8097"
 }
 
 group "default" {
