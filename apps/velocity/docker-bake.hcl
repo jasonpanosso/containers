@@ -4,12 +4,12 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate-git-tag: depName=PaperMC/Velocity
-  default = "v4.4.1"
+  default = "v4.4.2"
 }
 
 // commit of the VERSION tag
 variable "VERSION_COMMIT" {
-  default = "5138b837334144ed45e0584ac96f87c174b7883d"
+  default = "3d6e9690ffdde2d7a995a10a5a927ae1516c897d"
 }
 
 group "default" {
